@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tte-go-maintenance
-description: Maintain SigmaOS-tte-go (sigmaos): Maintain SigmaOS-tte-go implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-tte-go (sigmaos): Maintain SigmaOS-tte-go implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-tte-go Maintenance & Parity Skill
