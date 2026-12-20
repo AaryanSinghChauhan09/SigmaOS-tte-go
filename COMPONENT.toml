@@ -1,5 +1,6 @@
 [component]
 name = "tte-go"
+description = "Time-to-event tracking for SigmaOS - Go implementation of time tracking and scheduling utilities"
 id = "sigmaos-tte-go"
 kind = "component"
 license = "GPL-3.0-or-later"
