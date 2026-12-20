@@ -1,6 +1,6 @@
 # SigmaOS-tte-go
 
-SigmaOS -tte-go component.
+Time-to-event tracking for SigmaOS - Go implementation of time tracking and scheduling utilities.
 
 ## Overview
 
