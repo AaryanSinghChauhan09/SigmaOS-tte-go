@@ -4,7 +4,7 @@ Time-to-event tracking for SigmaOS - Go implementation of time tracking and sche
 
 ## Overview
 
-`SigmaOS-tte-go` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tte-go` — Time-to-event tracking for SigmaOS - Go implementation of time tracking and scheduling utilities. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
