@@ -1,5 +1,5 @@
 [component]
-name = "tte-go"
+name = "SigmaOS-tte-go"
 description = "Time-to-event tracking for SigmaOS - Go implementation of time tracking and scheduling utilities"
 id = "sigmaos-tte-go"
 kind = "component"
